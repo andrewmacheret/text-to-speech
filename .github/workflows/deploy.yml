@@ -14,6 +14,8 @@ permissions:
 
 jobs:
   deploy:
+    # Forks don't have AWS_ROLE_ARN, so they skip deploying
+    if: vars.AWS_ROLE_ARN != ''
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
