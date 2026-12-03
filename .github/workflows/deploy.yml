@@ -23,6 +23,12 @@ jobs:
         with:
           role-to-assume: ${{ vars.AWS_ROLE_ARN }}
           aws-region: us-east-1
+      # The page is served at /projects/text-to-speech without a trailing slash, so relative URLs
+      # need a base to stay in this folder. Added here rather than in the HTML so local dev still works.
+      - name: Add base URL
+        run: |
+          sed -i '0,/<head>/s||<head>\n<base href="/projects/text-to-speech/">|' www/index.html
+          grep -L '<base href="/projects/text-to-speech/">' www/index.html | (! grep .)
       # Without a cache-control header, browsers can keep old files for months
       # Everything under projects/text-to-speech comes from this repo, so --delete is safe
       - run: aws s3 sync www s3://andrewmacheret.com/projects/text-to-speech --delete --cache-control max-age=300
