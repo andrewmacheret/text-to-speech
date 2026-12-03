@@ -4,9 +4,9 @@
 
 Text-to-speech in the browser using the [Speech Synthesis API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Speech_API). Plain JavaScript, no libraries.
 
-Type some text, set the volume, pitch and rate, and pick from your browser's built-in voices. The voice list can be searched and sorted. It uses the same glassy look as the [cube](https://andrewmacheret.com/projects/cube/), [Monty Hall](https://andrewmacheret.com/projects/montyhall/) and [NHL](https://andrewmacheret.com/projects/nhl/) pages, follows the system's light or dark mode, and works on phones and desktops.
+Type some text, set the volume, pitch and rate, and pick from your browser's built-in voices. The voice list can be searched and sorted. It uses the same glassy look as the [cube](https://andrewmacheret.com/projects/cube), [Monty Hall](https://andrewmacheret.com/projects/montyhall) and [NHL](https://andrewmacheret.com/projects/nhl) pages, follows the system's light or dark mode, and works on phones and desktops.
 
-See it running at [https://andrewmacheret.com/projects/text-to-speech/](https://andrewmacheret.com/projects/text-to-speech/).
+See it running at [https://andrewmacheret.com/projects/text-to-speech/](https://andrewmacheret.com/projects/text-to-speech).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="www/screenshot-dark.png">
